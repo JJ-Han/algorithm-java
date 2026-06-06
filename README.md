@@ -5,7 +5,7 @@ Started from scratch — learning Java syntax alongside algorithmic concepts —
 and documented implementations that stood out during the process.
 
 Studied from:
-- Sedgewick's *Algorithms* (Princeton) — Coursera Part I & II
+- *Algorithms, Part I & II* by Robert Sedgewick & Kevin Wayne (Coursera)
 - LeetCode
 - GeeksforGeeks
 
